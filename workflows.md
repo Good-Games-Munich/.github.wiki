@@ -2,9 +2,9 @@
 
 ### Pre requirements
 
-- [git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
-- [Docker](https://www.docker.com/get-started/)
-- [docker-compose](https://docs.docker.com/compose/)
+- [git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup). Cheatsheets - [from GitHub](https://education.github.com/git-cheat-sheet-education.pdf) - [from atlassian](https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet) - [from gitlab](https://about.gitlab.com/images/press/git-cheat-sheet.pdf) - [git flow](https://danielkummer.github.io/git-flow-cheatsheet/)
+- [Docker](https://www.docker.com/get-started/). Cheatsheets - [from dockerlabs](https://dockerlabs.collabnix.com/docker/cheatsheet/) - [from docker](https://docs.docker.com/get-started/docker_cheatsheet.pdf).
+- [docker-compose](https://docs.docker.com/compose/). Cheatsheets - [from devhints](https://devhints.io/docker-compose) - [from jonlabelle](https://gist.github.com/jonlabelle/bd667a97666ecda7bbc4f1cc9446d43a)
 
 ### Local setup
 
