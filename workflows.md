@@ -1,5 +1,11 @@
 ## Services
 
+### Pre requirements
+
+- [git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup)
+- [Docker](https://www.docker.com/get-started/)
+- [docker-compose](https://docs.docker.com/compose/)
+
 ### Local setup
 
 1. Clone the repository. See [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
@@ -33,5 +39,15 @@ See [Creating a release](https://docs.github.com/en/repositories/releasing-proje
 
 1. Create a new public repository. See [Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo).
 2. Set it up following [repository-configuration](./repository-configuration.md).
-2. Make your first commits.
-3. Follow the setup form [reusable-workflows](https://github.com/Good-Games-Munich/reusable-workflows).
+3. Make your first commits.
+4. Follow the setup form [reusable-workflows](https://github.com/Good-Games-Munich/reusable-workflows).
+
+### Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git switch -c feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
