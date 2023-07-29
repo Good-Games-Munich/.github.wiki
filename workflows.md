@@ -37,6 +37,7 @@ See [Creating a release](https://docs.github.com/en/repositories/releasing-proje
 
 ### Create new services
 
+1. make sure to install the [pre requirements](#pre-requirements).
 1. Create a new public repository. See [Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo).
 2. Set it up following [repository-configuration](./repository-configuration.md).
 3. Make your first commits.
