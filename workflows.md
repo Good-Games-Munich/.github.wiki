@@ -1,0 +1,37 @@
+## Services
+
+### Local setup
+
+1. Clone the repository. See [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+2. Follow the `.env` instructions of the repository.
+3. Run `docker-compose up --build`.
+4. Open the local URL specified in the repository.
+
+### Workflow for new features/updates
+
+1. Create a new branch. See [Create a new branch with git](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches).
+2. Code the feature/make updates.
+3. Push the feature branch. See [Manage branches](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches).
+4. Create a merge request. See [Incorporating changes from a merge request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges).
+5. Merge it. See [Incorporating changes from a merge request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/about-pull-request-merges).
+6. Create a release. See [Create a release](#creating-a-release)
+
+### Creating a release
+
+See [Creating a release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
+
+1. Go on the release page of the repository and click `Draft a new release`.
+2. Click on `Choose a tag` and input the version you want following [Semantic Versioning](https://semver.org/lang/de/).
+3. Click `Create new tag: *`.
+4. Click on `Generate release notes`.
+5. Make changes if needed.
+6. Publish release.
+7. Wait for action to finish.
+8. Check the `production` environment if the deployment finished. See [about environments](https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment#about-environments).
+
+### Create new services
+
+1. Create a new public repository. See [Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo).
+2. Set it up following [repository-configuration](./repository-configuration.md).
+2. Make your first commits.
+3. Follow the setup form [reusable-workflows](https://github.com/Good-Games-Munich/reusable-workflows).
